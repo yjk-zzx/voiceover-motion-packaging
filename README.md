@@ -80,7 +80,13 @@ node -e "import('./scripts/browser.mjs').then(async m=>{const b=await m.launchBr
 
 ## Step 2　放置本仓库
 
-把本仓库整个目录放到当前运行时的技能目录。**目录名保持 `voiceover-motion-packaging`**，脚本靠相对路径找模板，改名不影响运行但会让文档对不上。
+先拿到本仓库（还在用 ZIP 解压的话，从这一步起改用 clone，后面才好更新）：
+
+```bash
+git clone https://github.com/yjk-zzx/voiceover-motion-packaging.git
+```
+
+然后把它整个目录放到当前运行时的技能目录。**目录名保持 `voiceover-motion-packaging`**，脚本靠相对路径找模板，改名不影响运行但会让文档对不上。
 
 | 运行时 | 放置位置 |
 |---|---|
@@ -177,7 +183,7 @@ rm -rf work/install-check
 把仓库地址发给你的 agent，加一句就够了：
 
 > 读这个仓库的 README，按里面的步骤自己把环境装好，装完告诉我缺什么。
-> 地址：【你的仓库地址】
+> 地址：https://github.com/yjk-zzx/voiceover-motion-packaging
 
 agent 装完后，再给它原片和 SRT，它就会按 `SKILL.md` 往下做。
 
