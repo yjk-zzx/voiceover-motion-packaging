@@ -1,0 +1,21 @@
+# 渲染产物与临时文件
+frames/
+samples/
+*.mp4
+*.mov
+*.log
+
+# 示例素材要保留
+!examples/*.jpg
+!examples/*.mp4
+
+# 依赖
+node_modules/
+.venv/
+.runtime/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

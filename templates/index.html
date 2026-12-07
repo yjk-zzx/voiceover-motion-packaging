@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>WorkBuddy × 招聘场景 — 口播包装</title>
+<style>
+@font-face{font-family:FilmSans;src:url('assets/fonts/NotoSansSC.ttf') format('truetype');font-weight:100 900;font-synthesis:none}
+@font-face{font-family:FilmNum;src:url('assets/fonts/BebasNeue-Regular.ttf') format('truetype');font-weight:400;font-synthesis:none}
+@font-face{font-family:FilmCond;src:url('assets/fonts/BarlowCondensed-Bold.ttf') format('truetype');font-weight:700;font-synthesis:none}
+html,body{margin:0;background:#0b1220;overflow:hidden}
+#stage{width:1080px;height:1920px;position:relative}
+</style>
+<div id="stage"></div>
+<script type="importmap">
+{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}
+</script>
+<script type="module">
+import { createFilm } from './film.js';
+const stage = document.getElementById('stage');
+const film = await createFilm(stage);
+window.film = film;
+window.__filmReady = true;
+</script>

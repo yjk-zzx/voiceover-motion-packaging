@@ -1,0 +1,16 @@
+# 统一换行符，避免 Windows 检出后 shell 脚本在 macOS/Linux 上跑不起来
+* text=auto
+
+*.sh   text eol=lf
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+
+# 二进制，不做任何转换
+*.mp4 binary
+*.mov binary
+*.jpg binary
+*.png binary
+*.ttf binary
+*.zip binary
